@@ -78,6 +78,20 @@
     },
     "currency": {
       "dropdown_label": "Currency"
+    },
+    "cart_drawer": {
+      "title": "Cart",
+      "view_cart": "View Cart",
+      "checkout": "Checkout",
+      "cart_empty": "Your cart is currently empty.",
+      "start_shopping": "Start Shopping",
+      "you_may_also_like": "You may also like",
+      "add_order_note": "Add order note",
+      "save": "Save",
+      "free_shipping": {
+        "spend_more_for_free_shipping_html": "Spend <span>{{ amount }}</span> more for FREE shipping.",
+        "free_shipping_applied_at_checkout": "FREE shipping will be applied at checkout"
+      }
     }
   },
   "sections": {
@@ -105,6 +119,43 @@
       "pause": "Pause video",
       "resume": "Resume video",
       "close": "Close video"
+    },
+    "cart": {
+      "subtotal": "Subtotal",
+      "remove_title": "Remove {{ title }}",
+      "taxes_and_shipping_policy_at_checkout_html": "Taxes and <a href=\"{{ link }}\">shipping</a> calculated at checkout",
+      "taxes_included_but_shipping_at_checkout": "Tax included and shipping calculated at checkout",
+      "taxes_included_and_shipping_policy_html": "Tax included. <a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
+      "taxes_and_shipping_at_checkout": "Taxes and shipping calculated at checkout",
+      "terms": "I agree with the terms and conditions",
+      "terms_html": "I agree with the <a href='{{ url }}' target='_blank'>terms and conditions</a>",
+      "title": "Your cart",
+      "order_summary": "Order summary",
+      "add_notes": "Add notes",
+      "note": "Order special instructions",
+      "checkout": "Checkout",
+      "empty": "Your cart is empty",
+      "ready": "Ready to find your new favorite products?",
+      "cart_error": "There was an error while updating your cart. Please try again.",
+      "cart_quantity_error_html": "You can only add {{ quantity }} of this item to your cart.",
+      "headings": {
+        "product": "Product",
+        "price": "Price",
+        "total": "Total",
+        "quantity": "Quantity"
+      },
+      "terms_confirm": "You must agree with the terms and conditions of sales to check out",
+      "shipping_estimator": {
+        "estimate_shipping": "Estimate shipping",
+        "country": "Country",
+        "province": "Province",
+        "zip_code": "Zip code",
+        "submit": "Estimate",
+        "no_results": "Sorry, we do not ship to your address.",
+        "one_result": "There is one shipping rate for your address:",
+        "multiple_results": "There are several shipping rates for your address:",
+        "error": "One or more error occurred while retrieving shipping rates:"
+      }
     }
   },
   "blogs": {
@@ -142,14 +193,10 @@
       "remove": "Remove",
       "subtotal": "Subtotal",
       "savings": "You're saving",
-      "taxes_and_shipping_at_checkout":
-        "Taxes and shipping calculated at checkout",
-      "taxes_and_shipping_policy_at_checkout_html":
-        "Taxes and <a href=\"{{ link }}\">shipping</a> calculated at checkout",
-      "taxes_included_but_shipping_at_checkout":
-        "Tax included and shipping calculated at checkout",
-      "taxes_included_and_shipping_policy_html":
-        "Tax included. <a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
+      "taxes_and_shipping_at_checkout": "Taxes and shipping calculated at checkout",
+      "taxes_and_shipping_policy_at_checkout_html": "Taxes and <a href=\"{{ link }}\">shipping</a> calculated at checkout",
+      "taxes_included_but_shipping_at_checkout": "Tax included and shipping calculated at checkout",
+      "taxes_included_and_shipping_policy_html": "Tax included. <a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
       "update": "Update",
       "checkout": "Check out",
       "empty": "Your cart is currently empty.",
@@ -300,12 +347,12 @@
   "homepage": {
     "onboarding": {
       "product_title": "Your product's name",
-      "product_description": "This area is used to describe your product’s details. Tell customers about the look, feel, and style of your product. Add details on color, materials used, sizing, and where it was made.",
+      "product_description": "This area is used to describe your product\u2019s details. Tell customers about the look, feel, and style of your product. Add details on color, materials used, sizing, and where it was made.",
       "collection_title": "Your collection's name",
       "blog_title": "Your post's title",
-      "blog_excerpt": "Your store hasn’t published any blog posts yet. A blog can be used to talk about new product launches, tips, or other news you want to share with your customers. You can check out Shopify’s ecommerce blog for inspiration and advice for your own store and blog.",
+      "blog_excerpt": "Your store hasn\u2019t published any blog posts yet. A blog can be used to talk about new product launches, tips, or other news you want to share with your customers. You can check out Shopify\u2019s ecommerce blog for inspiration and advice for your own store and blog.",
       "blog_author": "Author name",
-      "no_content": "This section doesn’t currently include any content. Add content to this section using the sidebar."
+      "no_content": "This section doesn\u2019t currently include any content. Add content to this section using the sidebar."
     }
   },
   "layout": {
@@ -339,15 +386,27 @@
       "unavailable": "Unavailable",
       "on_sale": "Sale",
       "sale_price": "Sale price",
-      "quantity": "Quantity",
       "add_to_cart": "Add to cart",
       "back_to_collection": "Back to {{ title }}",
       "vendor": "Vendor",
+      "quick_view": "Quick view",
       "quantity_minimum_message": "Quantity must be 1 or more",
       "include_taxes": "Tax included.",
-      "shipping_policy_html":
-      "<a href=\"{{ link }}\">Shipping</a> calculated at checkout."
+      "shipping_policy_html": "<a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
+      "quantity": {
+        "label": "Quantity",
+        "input_label": "Quantity for {{ product }}",
+        "increase": "Increase quantity for {{ product }}",
+        "decrease": "Decrease quantity for {{ product }}"
+      }
     }
+  },
+  "discounts": {
+    "discount_code": "Discount code",
+    "discount_code_error": "Discount code cannot be applied to your cart",
+    "discounts": "Discounts",
+    "add_discount_code": "Add discount code",
+    "apply": "Apply"
   },
   "gift_cards": {
     "issued": {
@@ -362,7 +421,7 @@
       "print": "Print this gift card",
       "remaining_html": "{{ balance }} left",
       "add_to_apple_wallet": "Add to Apple Wallet",
-      "qr_image_alt": "QR code — scan to redeem gift card"
+      "qr_image_alt": "QR code \u2014 scan to redeem gift card"
     }
   }
 }

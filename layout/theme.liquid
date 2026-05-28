@@ -37,6 +37,7 @@
   {% include 'social-meta-tags' %}
 
   {{ 'theme.scss.css' | asset_url | stylesheet_tag }}
+  {{ 'cart-drawer.css' | asset_url | stylesheet_tag }}
 
   <script>
     var theme = {
@@ -57,7 +58,16 @@
         newWindowExternal: {{ 'general.accessibility.link_messages.new_window_and_external' | t | json }},
         quantityMinimumMessage: {{ 'products.product.quantity_minimum_message' | t | json }}
       },
-      moneyFormat: {{ shop.money_format | json }}
+      moneyFormat: {{ shop.money_format | json }},
+      routes: {
+        cart_url: '{{ routes.cart_url }}',
+        cart_add_url: '{{ routes.cart_add_url }}',
+        cart_change_url: '{{ routes.cart_change_url }}',
+        cart_update_url: '{{ routes.cart_update_url }}'
+      },
+      settings: {
+        money_with_currency_format: {{ shop.money_with_currency_format | json }}
+      }
     }
 
     document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
@@ -114,6 +124,17 @@
     </div>
 
   </div>
+
+  {% section 'cart-drawer' %}
+  <div class="click-capture"></div>
+  <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
+  {%- if settings.cart_drawer_add_discounts -%}
+    {{ 'cart-discounts.css' | asset_url | stylesheet_tag }}
+    <script src="{{ 'cart-discounts.js' | asset_url }}" defer="defer"></script>
+  {%- endif -%}
+  {%- if settings.cart_terms_conditions_enable -%}
+    <script src="{{ 'terms-checkbox.js' | asset_url }}" defer="defer"></script>
+  {%- endif -%}
 
   <ul hidden>
     <li id="a11y-refresh-page-message">{{ 'general.accessibility.refresh_page' | t }}</li>

@@ -918,5 +918,103 @@
         }
       }
     ]
+  },
+  {
+    "name": "Cart",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "These settings affect both the cart and the cart drawer."
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_terms_conditions_enable",
+        "label": "Enable terms and conditions checkbox",
+        "default": false
+      },
+      {
+        "type": "url",
+        "id": "cart_terms_conditions_page",
+        "label": "Terms and conditions page"
+      }
+    ]
+  },
+  {
+    "name": "Cart Drawer",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "cart_drawer",
+        "label": "Show cart drawer",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_drawer_notes",
+        "label": "Enable cart notes",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_recommendations",
+        "label": "Show cart recommendations",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_drawer_cart_button",
+        "label": "Show cart button",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_drawer_checkout_button",
+        "label": "Show checkout button",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_drawer_add_discounts",
+        "label": "Show add discount form",
+        "default": true
+      },
+      {
+        "type": "header",
+        "content": "Free shipping message",
+        "info": "The free shipping bar is configured separately from your actual shipping rates."
+      },
+      {
+        "type": "checkbox",
+        "id": "free_shipping",
+        "label": "Show free shipping message",
+        "default": false
+      },
+      {
+        "type": "text",
+        "id": "free_shipping_minimum",
+        "label": "Free shipping minimum amount",
+        "default": "250",
+        "info": "Enter the value without a currency symbol. Example: '100.00'"
+      }
+    ]
+  },
+  {
+    "name": "Currency format",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Currency codes"
+      },
+      {
+        "type": "paragraph",
+        "content": "Example: $10.00 USD."
+      },
+      {
+        "type": "checkbox",
+        "id": "currency_code_enabled",
+        "label": "Show currency codes",
+        "default": false
+      }
+    ]
   }
 ]

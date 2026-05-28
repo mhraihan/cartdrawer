@@ -1,0 +1,35 @@
+{%- render 'cart-drawer', section: section -%}
+{% schema %}
+{
+  "name": "Cart drawer",
+  "class": "cart-drawer-section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_skeleton",
+      "label": "Show skeleton loader",
+      "default": true,
+      "info": "Displays a skeleton placeholder while cart content loads after adding a product."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "promotion",
+      "name": "Promotion",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Content",
+          "default": "Add campaign text here."
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
